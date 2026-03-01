@@ -1,0 +1,15 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Esôfago Chunk 02 — Lane zigzag, difficulty 1 -->
+<ChunkData difficultyTag="1" biome="Esofago" length="30">
+  <Objects>
+    <!-- Zigzag coin trail — teaches lane switching -->
+    <Object type="Coin" prefabName="Coin" lane="0" z="3.0"  tag="Coin"/>
+    <Object type="Coin" prefabName="Coin" lane="2" z="7.0"  tag="Coin"/>
+    <Object type="Coin" prefabName="Coin" lane="0" z="11.0" tag="Coin"/>
+    <Object type="Coin" prefabName="Coin" lane="2" z="15.0" tag="Coin"/>
+    <!-- Mucus blob blocking left and center, player goes right -->
+    <Object type="Obstacle" prefabName="MucusBlob" lane="0" z="20.0" tag="Obstacle"/>
+    <Object type="Obstacle" prefabName="MucusBlob" lane="1" z="20.0" tag="Obstacle"/>
+    <!-- Safe right lane -->
+  </Objects>
+</ChunkData>

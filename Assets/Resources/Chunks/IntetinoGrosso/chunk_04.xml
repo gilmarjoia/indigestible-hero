@@ -1,0 +1,23 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Intestino Grosso Chunk 04 — Methanogenic mayhem, difficulty 3 -->
+<ChunkData difficultyTag="3" biome="IntetinoGrosso" length="40">
+  <Objects>
+    <!-- Methane bubble obstacles rolling all lanes rapidly -->
+    <Object type="Hazard"   prefabName="MethaneBubble" lane="0" z="4.0"  tag="Obstacle"/>
+    <Object type="Hazard"   prefabName="MethaneBubble" lane="2" z="6.0"  tag="Obstacle"/>
+    <Object type="Hazard"   prefabName="MethaneBubble" lane="1" z="8.0"  tag="Obstacle"/>
+    <Object type="Hazard"   prefabName="MethaneBubble" lane="0" z="11.0" tag="Obstacle"/>
+    <Object type="Hazard"   prefabName="MethaneBubble" lane="2" z="13.0" tag="Obstacle"/>
+    <!-- Bacteria wall with one gap (lane 1) -->
+    <Object type="Obstacle" prefabName="BacteriumLarge" lane="0" z="22.0" tag="Obstacle"/>
+    <Object type="Obstacle" prefabName="BacteriumLarge" lane="2" z="22.0" tag="Obstacle"/>
+    <Object type="Coin"     prefabName="Coin"           lane="1" z="22.0" tag="Coin"/>
+    <!-- Second methane volley -->
+    <Object type="Hazard"   prefabName="MethaneBubble" lane="1" z="28.0" tag="Obstacle"/>
+    <Object type="Hazard"   prefabName="MethaneBubble" lane="0" z="31.0" tag="Obstacle"/>
+    <Object type="Hazard"   prefabName="MethaneBubble" lane="2" z="33.0" tag="Obstacle"/>
+    <!-- Coin cluster at exit -->
+    <Object type="Coin"     prefabName="Coin"           lane="0" z="38.0" tag="Coin"/>
+    <Object type="Coin"     prefabName="Coin"           lane="2" z="38.0" tag="Coin"/>
+  </Objects>
+</ChunkData>

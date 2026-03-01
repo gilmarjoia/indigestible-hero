@@ -1,0 +1,85 @@
+<?xml version="1.0" encoding="utf-8"?>
+<xs:schema xmlns:xs="http://www.w3.org/2001/XMLSchema"
+           elementFormDefault="qualified">
+
+  <!-- ═══════════════════════════════════════════════════════════════════════
+       ChunkData — root element for every chunk XML file
+       Attributes:
+         difficultyTag  integer 1-5 (DDA filter)
+         biome          string  (Esofago | Estomago | IntetinoDelgado | IntetinoGrosso)
+         length         float   metres this chunk occupies in Z
+       ═══════════════════════════════════════════════════════════════════════ -->
+  <xs:element name="ChunkData">
+    <xs:complexType>
+      <xs:sequence>
+        <xs:element name="Objects" minOccurs="0" maxOccurs="1">
+          <xs:complexType>
+            <xs:sequence>
+              <xs:element name="Object" type="ChunkObjectType"
+                          minOccurs="0" maxOccurs="unbounded"/>
+            </xs:sequence>
+          </xs:complexType>
+        </xs:element>
+      </xs:sequence>
+
+      <xs:attribute name="difficultyTag" use="required">
+        <xs:simpleType>
+          <xs:restriction base="xs:integer">
+            <xs:minInclusive value="1"/>
+            <xs:maxInclusive value="5"/>
+          </xs:restriction>
+        </xs:simpleType>
+      </xs:attribute>
+
+      <xs:attribute name="biome" use="required">
+        <xs:simpleType>
+          <xs:restriction base="xs:string">
+            <xs:enumeration value="Esofago"/>
+            <xs:enumeration value="Estomago"/>
+            <xs:enumeration value="IntetinoDelgado"/>
+            <xs:enumeration value="IntetinoGrosso"/>
+          </xs:restriction>
+        </xs:simpleType>
+      </xs:attribute>
+
+      <xs:attribute name="length" type="xs:float" use="required"/>
+    </xs:complexType>
+  </xs:element>
+
+  <!-- ═══════════════════════════════════════════════════════════════════════
+       ChunkObjectType — one spawnable entity within a chunk
+       Attributes:
+         type       string  (Obstacle | Coin | Hazard)
+         prefabName string  name inside Resources/Prefabs/
+         lane       integer 0=left / 1=center / 2=right
+         z          float   local Z offset from chunk origin
+         tag        string  Unity GameObject tag to assign at spawn
+       ═══════════════════════════════════════════════════════════════════════ -->
+  <xs:complexType name="ChunkObjectType">
+    <xs:attribute name="type" use="required">
+      <xs:simpleType>
+        <xs:restriction base="xs:string">
+          <xs:enumeration value="Obstacle"/>
+          <xs:enumeration value="Coin"/>
+          <xs:enumeration value="Hazard"/>
+        </xs:restriction>
+      </xs:simpleType>
+    </xs:attribute>
+
+    <xs:attribute name="prefabName" type="xs:string" use="required"/>
+
+    <xs:attribute name="lane" use="required">
+      <xs:simpleType>
+        <xs:restriction base="xs:integer">
+          <xs:minInclusive value="0"/>
+          <xs:maxInclusive value="2"/>
+        </xs:restriction>
+      </xs:simpleType>
+    </xs:attribute>
+
+    <xs:attribute name="z" type="xs:float" use="required"/>
+
+    <xs:attribute name="tag" type="xs:string" use="required"/>
+  </xs:complexType>
+
+</xs:schema>

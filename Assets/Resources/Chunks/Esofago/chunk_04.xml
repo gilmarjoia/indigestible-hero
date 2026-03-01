@@ -1,0 +1,18 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Esôfago Chunk 04 — Narrow corridor, mucus walls, difficulty 3 -->
+<ChunkData difficultyTag="3" biome="Esofago" length="30">
+  <Objects>
+    <!-- Dense mucus corridor — only center lane open -->
+    <Object type="Obstacle" prefabName="MucusWall" lane="0" z="5.0"  tag="Obstacle"/>
+    <Object type="Obstacle" prefabName="MucusWall" lane="2" z="5.0"  tag="Obstacle"/>
+    <Object type="Obstacle" prefabName="MucusWall" lane="0" z="10.0" tag="Obstacle"/>
+    <Object type="Obstacle" prefabName="MucusWall" lane="2" z="10.0" tag="Obstacle"/>
+    <!-- Peristalsis ring in middle of narrow corridor -->
+    <Object type="Obstacle" prefabName="PeristalsisRing" lane="1" z="18.0" tag="Obstacle"/>
+    <Object type="Obstacle" prefabName="PeristalsisRing" lane="0" z="18.0" tag="Obstacle"/>
+    <Object type="Obstacle" prefabName="PeristalsisRing" lane="2" z="18.0" tag="Obstacle"/>
+    <!-- Coins only accessible in center (high risk) -->
+    <Object type="Coin" prefabName="Coin" lane="1" z="7.0"  tag="Coin"/>
+    <Object type="Coin" prefabName="Coin" lane="1" z="12.0" tag="Coin"/>
+  </Objects>
+</ChunkData>

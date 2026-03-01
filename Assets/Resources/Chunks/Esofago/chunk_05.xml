@@ -1,0 +1,25 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Esôfago Chunk 05 — Gauntlet of peristaltic waves, difficulty 4 -->
+<ChunkData difficultyTag="4" biome="Esofago" length="40">
+  <Objects>
+    <!-- Wave sequence with alternating safe lanes -->
+    <Object type="Obstacle" prefabName="PeristalsisRing" lane="0" z="5.0"  tag="Obstacle"/>
+    <Object type="Obstacle" prefabName="PeristalsisRing" lane="1" z="5.0"  tag="Obstacle"/>
+    <!-- Lane 2 safe at z=5 -->
+    <Object type="Obstacle" prefabName="PeristalsisRing" lane="1" z="12.0" tag="Obstacle"/>
+    <Object type="Obstacle" prefabName="PeristalsisRing" lane="2" z="12.0" tag="Obstacle"/>
+    <!-- Lane 0 safe at z=12 -->
+    <Object type="Obstacle" prefabName="PeristalsisRing" lane="0" z="20.0" tag="Obstacle"/>
+    <Object type="Obstacle" prefabName="PeristalsisRing" lane="2" z="20.0" tag="Obstacle"/>
+    <!-- Lane 1 safe at z=20 — jump over with coin reward -->
+    <Object type="Coin" prefabName="Coin" lane="1" z="20.0" tag="Coin"/>
+    <!-- Final triple wave -->
+    <Object type="Obstacle" prefabName="PeristalsisRing" lane="0" z="30.0" tag="Obstacle"/>
+    <Object type="Obstacle" prefabName="PeristalsisRing" lane="1" z="30.0" tag="Obstacle"/>
+    <Object type="Obstacle" prefabName="PeristalsisRing" lane="2" z="30.0" tag="Obstacle"/>
+    <!-- Coins awaiting beyond the gauntlet -->
+    <Object type="Coin" prefabName="Coin" lane="0" z="36.0" tag="Coin"/>
+    <Object type="Coin" prefabName="Coin" lane="1" z="36.0" tag="Coin"/>
+    <Object type="Coin" prefabName="Coin" lane="2" z="36.0" tag="Coin"/>
+  </Objects>
+</ChunkData>

@@ -1,0 +1,20 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Estômago Chunk 04 — Enzyme storm, difficulty 3 -->
+<ChunkData difficultyTag="3" biome="Estomago" length="38">
+  <Objects>
+    <!-- Dense enzyme swarm — all three lanes affected in waves -->
+    <Object type="Obstacle" prefabName="EnzymeGlob" lane="0" z="5.0"  tag="Obstacle"/>
+    <Object type="Obstacle" prefabName="EnzymeGlob" lane="1" z="7.0"  tag="Obstacle"/>
+    <Object type="Obstacle" prefabName="EnzymeGlob" lane="2" z="5.0"  tag="Obstacle"/>
+    <Object type="Obstacle" prefabName="EnzymeGlob" lane="0" z="14.0" tag="Obstacle"/>
+    <Object type="Obstacle" prefabName="EnzymeGlob" lane="1" z="12.0" tag="Obstacle"/>
+    <Object type="Obstacle" prefabName="EnzymeGlob" lane="2" z="16.0" tag="Obstacle"/>
+    <!-- Acid pool cutting off two lanes at the end -->
+    <Object type="Hazard"   prefabName="AcidPool"   lane="0" z="28.0" tag="Obstacle"/>
+    <Object type="Hazard"   prefabName="AcidPool"   lane="1" z="28.0" tag="Obstacle"/>
+    <!-- Only lane 2 viable — coin reward -->
+    <Object type="Coin"     prefabName="Coin"        lane="2" z="28.0" tag="Coin"/>
+    <Object type="Coin"     prefabName="Coin"        lane="2" z="32.0" tag="Coin"/>
+    <Object type="Coin"     prefabName="Coin"        lane="2" z="35.0" tag="Coin"/>
+  </Objects>
+</ChunkData>

@@ -1,0 +1,18 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Intestino Grosso Chunk 01 — Bacteria scouts, difficulty 1 -->
+<ChunkData difficultyTag="1" biome="IntetinoGrosso" length="28">
+  <Objects>
+    <!-- Lone bacterium blocking center lane -->
+    <Object type="Obstacle" prefabName="Bacterium"  lane="1" z="8.0"  tag="Obstacle"/>
+    <!-- Coins around it -->
+    <Object type="Coin"     prefabName="Coin"        lane="0" z="8.0"  tag="Coin"/>
+    <Object type="Coin"     prefabName="Coin"        lane="2" z="8.0"  tag="Coin"/>
+    <!-- Harmless gas cloud (visual only, no damage — but coin inside!) -->
+    <Object type="Hazard"   prefabName="GasCloud"    lane="1" z="16.0" tag="Obstacle"/>
+    <Object type="Coin"     prefabName="Coin"        lane="1" z="16.0" tag="Coin"/>
+    <!-- Pair of bacteria flanking a single lane -->
+    <Object type="Obstacle" prefabName="Bacterium"  lane="0" z="22.0" tag="Obstacle"/>
+    <Object type="Obstacle" prefabName="Bacterium"  lane="2" z="22.0" tag="Obstacle"/>
+    <Object type="Coin"     prefabName="Coin"        lane="1" z="22.0" tag="Coin"/>
+  </Objects>
+</ChunkData>

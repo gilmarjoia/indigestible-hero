@@ -1,0 +1,17 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Estômago Chunk 03 — Gastric geyser, difficulty 2 -->
+<ChunkData difficultyTag="2" biome="Estomago" length="30">
+  <Objects>
+    <!-- Gastric geysers (timed vertical hazard) — jump over -->
+    <Object type="Hazard"   prefabName="GastricGeyser" lane="0" z="6.0"  tag="Obstacle"/>
+    <Object type="Hazard"   prefabName="GastricGeyser" lane="2" z="10.0" tag="Obstacle"/>
+    <Object type="Hazard"   prefabName="GastricGeyser" lane="1" z="14.0" tag="Obstacle"/>
+    <!-- Coins floating above geysers (reward for jumping at right moment) -->
+    <Object type="Coin"     prefabName="Coin"           lane="0" z="6.0"  tag="Coin"/>
+    <Object type="Coin"     prefabName="Coin"           lane="2" z="10.0" tag="Coin"/>
+    <Object type="Coin"     prefabName="Coin"           lane="1" z="14.0" tag="Coin"/>
+    <!-- Acid pool near the end -->
+    <Object type="Hazard"   prefabName="AcidPool"       lane="1" z="22.0" tag="Obstacle"/>
+    <Object type="Coin"     prefabName="Coin"           lane="0" z="22.0" tag="Coin"/>
+  </Objects>
+</ChunkData>

@@ -1,0 +1,18 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Intestino Grosso Chunk 02 — Gas burst gauntlet, difficulty 2 -->
+<ChunkData difficultyTag="2" biome="IntetinoGrosso" length="32">
+  <Objects>
+    <!-- Gas blasts (ground eruptions) in alternating lanes -->
+    <Object type="Hazard"   prefabName="GasBurst"  lane="0" z="5.0"  tag="Obstacle"/>
+    <Object type="Hazard"   prefabName="GasBurst"  lane="2" z="9.0"  tag="Obstacle"/>
+    <Object type="Hazard"   prefabName="GasBurst"  lane="1" z="13.0" tag="Obstacle"/>
+    <!-- Bacteria duo blocking two lanes after gas section -->
+    <Object type="Obstacle" prefabName="Bacterium" lane="0" z="20.0" tag="Obstacle"/>
+    <Object type="Obstacle" prefabName="Bacterium" lane="1" z="20.0" tag="Obstacle"/>
+    <Object type="Coin"     prefabName="Coin"      lane="2" z="20.0" tag="Coin"/>
+    <Object type="Coin"     prefabName="Coin"      lane="2" z="24.0" tag="Coin"/>
+    <!-- Gas cloud with coin reward -->
+    <Object type="Hazard"   prefabName="GasCloud"  lane="1" z="28.0" tag="Obstacle"/>
+    <Object type="Coin"     prefabName="Coin"      lane="0" z="28.0" tag="Coin"/>
+  </Objects>
+</ChunkData>

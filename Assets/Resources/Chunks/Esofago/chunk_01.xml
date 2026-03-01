@@ -1,0 +1,15 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Esôfago Chunk 01 — Slow entrance, tutorial-style, difficulty 1 -->
+<ChunkData difficultyTag="1" biome="Esofago" length="25">
+  <Objects>
+    <!-- Coin trail down center lane -->
+    <Object type="Coin" prefabName="Coin" lane="1" z="4.0"  tag="Coin"/>
+    <Object type="Coin" prefabName="Coin" lane="1" z="6.0"  tag="Coin"/>
+    <Object type="Coin" prefabName="Coin" lane="1" z="8.0"  tag="Coin"/>
+    <Object type="Coin" prefabName="Coin" lane="1" z="10.0" tag="Coin"/>
+    <!-- Single peristaltic contraction ring obstacle, avoided by sliding -->
+    <Object type="Obstacle" prefabName="PeristalsisRing" lane="1" z="15.0" tag="Obstacle"/>
+    <Object type="Obstacle" prefabName="PeristalsisRing" lane="0" z="15.0" tag="Obstacle"/>
+    <Object type="Obstacle" prefabName="PeristalsisRing" lane="2" z="15.0" tag="Obstacle"/>
+  </Objects>
+</ChunkData>

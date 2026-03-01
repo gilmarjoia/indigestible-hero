@@ -1,0 +1,25 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Estômago Chunk 05 — HCl flood, difficulty 4 (corn is immune but gets slowed!) -->
+<ChunkData difficultyTag="4" biome="Estomago" length="45">
+  <Objects>
+    <!-- Flooding acid (static hazard zone tiles) -->
+    <Object type="Hazard"   prefabName="AcidPool"    lane="0" z="5.0"  tag="Obstacle"/>
+    <Object type="Hazard"   prefabName="AcidPool"    lane="0" z="10.0" tag="Obstacle"/>
+    <Object type="Hazard"   prefabName="AcidPool"    lane="0" z="15.0" tag="Obstacle"/>
+    <Object type="Hazard"   prefabName="AcidPool"    lane="2" z="5.0"  tag="Obstacle"/>
+    <Object type="Hazard"   prefabName="AcidPool"    lane="2" z="10.0" tag="Obstacle"/>
+    <Object type="Hazard"   prefabName="AcidPool"    lane="2" z="15.0" tag="Obstacle"/>
+    <!-- Enzyme globs in center -->
+    <Object type="Obstacle" prefabName="EnzymeGlob"  lane="1" z="8.0"  tag="Obstacle"/>
+    <Object type="Obstacle" prefabName="EnzymeGlob"  lane="1" z="13.0" tag="Obstacle"/>
+    <!-- Gastric geysers forcing jumps mid-stream -->
+    <Object type="Hazard"   prefabName="GastricGeyser" lane="0" z="22.0" tag="Obstacle"/>
+    <Object type="Hazard"   prefabName="GastricGeyser" lane="1" z="25.0" tag="Obstacle"/>
+    <Object type="Hazard"   prefabName="GastricGeyser" lane="2" z="22.0" tag="Obstacle"/>
+    <!-- High-value coin cluster as payoff -->
+    <Object type="Coin"     prefabName="Coin"          lane="0" z="35.0" tag="Coin"/>
+    <Object type="Coin"     prefabName="Coin"          lane="1" z="35.0" tag="Coin"/>
+    <Object type="Coin"     prefabName="Coin"          lane="2" z="35.0" tag="Coin"/>
+    <Object type="Coin"     prefabName="Coin"          lane="1" z="40.0" tag="Coin"/>
+  </Objects>
+</ChunkData>
